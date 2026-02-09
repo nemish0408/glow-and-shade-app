@@ -15,6 +15,7 @@ import Consulting from "./pages/services/Consulting";
 import Support from "./pages/services/Support";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import Chat from "./pages/Chat";
 import BiomecicalEquipment from "./pages/products/BiomecicalEquipment";
 import SurgicalAccessories from "./pages/products/SurgicalAccessories";
 import Calibration from "./pages/services/Calibration";
@@ -46,6 +47,9 @@ const App = () => (
               
               {/* Contact Route */}
               <Route path="/contact" element={<Contact />} />
+
+              {/* Chat Route */}
+              <Route path="/chat" element={<Chat />} />
               
               <Route path="*" element={<NotFound />} />
             </Routes>

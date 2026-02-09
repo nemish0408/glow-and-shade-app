@@ -39,5 +39,9 @@ export const MENU_ITEMS = [
   { 
     title: 'Contact', 
     href: '/contact' 
+  },
+  {
+    title: 'Chat',
+    href: '/chat'
   }
 ];
